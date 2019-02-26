@@ -17,6 +17,7 @@ Development steps taken:
 ## Project generation with Spring Initializr. 
 ![](https://imgur.com/tA6gD49.png)
 4. Download it into your project folder that was created after cloning the git repository.
+
 5. Extract the contents to the parent folder.
 
 
