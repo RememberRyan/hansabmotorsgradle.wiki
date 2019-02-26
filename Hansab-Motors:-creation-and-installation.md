@@ -74,14 +74,19 @@ Gradle check performed and passed.
 ## 16. Git: Master branch commit
 ### Terminal
 `git update`
+
 `git status`
+
 `git add .`
+
 `git commit ‐m "master branch initial commit. Tests complete. Some dependencies disabled"`
+
 `git push`
 
 ## 17. Front End preparation/conversion
 ### gradle.build
 `implementation('nz.net.ultraq.thymeleaf:thymeleaf­layout­dialect')`
+
 Added thymeleaf layout dependency
 
 ### 18. IntelliJ project structure
