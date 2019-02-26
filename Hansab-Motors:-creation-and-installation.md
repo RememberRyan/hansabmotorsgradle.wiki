@@ -22,9 +22,11 @@ Development steps taken:
 
 ## Import project option with IntelliJ
 ![](https://imgur.com/oGUYj4Z.png)
+
 6. Import
 
 ![](https://imgur.com/8QXzuSZ.png)
+
 7. Choose ‘Gradle’
 
 ![](https://imgur.com/zh4wHXB.png)
@@ -66,6 +68,7 @@ Success!
 15. Disabling dependencies not currently in use (to be used later)
 
 ![](https://imgur.com/gZYFW0c.png)
+
 Gradle check performed and passed.
 
 ## 16. Git: Master branch commit
@@ -83,14 +86,20 @@ Added thymeleaf layout dependency
 
 ### 18. IntelliJ project structure
 ![](https://imgur.com/rZsQSRU.png)
+
 New directories created within ‘resources’ for the theme page assets to be placed accordingly.
 
 [Git checkout:](https://stackoverflow.com/a/47631215) [new branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
 ### Terminal
 `$ git pull`
+
 Before creating a new branch, pull the changes from upstream. Your master needs to be up to date.
+
 `$ git checkout -b feature/layout`
+
 Create the branch on your local machine and switch in this branch
+
 `$ git push origin feature/layout`
+
 Push the branch on github
 
