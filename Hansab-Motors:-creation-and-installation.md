@@ -33,12 +33,16 @@ Development steps taken:
 8. Make sure the following options are selected. Click ‘Finish’ to proceed to the next screen.
 ### Terminal 
 9. Create git ignore file
+
 `$pwd // make sure you’re in the correct directory`
+
 `$touch .gitignore // to create the (hidden) file`
+
 `$vim .gitignore // an editor`
 
 ### VIM
 10. Inside the .gitignore file, add: 
+
 `.idea/ `
 
 11. [Save and quit your saved VIM amendment to .gitignore file](https://kb.iu.edu/d/adxz)
@@ -46,19 +50,24 @@ To get into it, press Esc and then : (the colon). The cursor will go to the bott
 
 ### 12. Terminal
 `git add .`  
+
 // unwrited changes, so add to stage. The ‘dot’ adds subfiles
+
 `git commit ‐m "basic structure created"`
 
 
 ### 13. build.gradle
 `apply plugin: 'org.springframework.boot'`
+
 The above line within the build.gradle file is needed to run the project from the CLI
 
 `apply plugin: 'io.spring.dependency­management'`
+
 Controls all the dependency versions according to what we set as the springBootVersion
 
 ### 14. Terminal
 `gradle bootrun`
+
 Run the application with additional Spring Boot features
 
 ![](https://imgur.com/MCSbOY0.png)
